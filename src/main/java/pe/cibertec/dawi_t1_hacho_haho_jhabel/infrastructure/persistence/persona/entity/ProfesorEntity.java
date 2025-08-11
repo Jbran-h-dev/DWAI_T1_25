@@ -14,11 +14,11 @@ import java.util.Set;
 @Entity
 @Table(name = "profesores")
 @DiscriminatorValue("Profesor")
-@lombok.Getter
-@lombok.Setter
-@lombok.NoArgsConstructor
-@lombok.AllArgsConstructor
-@lombok.Builder
+@Getter
+@Setter
+@NoArgsConstructor
+@AllArgsConstructor
+@Builder
 public class ProfesorEntity extends PersonaEntity {
     
     @Column(name = "codigo_empleado", nullable = false, unique = true, length = 20)
